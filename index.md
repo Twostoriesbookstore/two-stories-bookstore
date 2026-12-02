@@ -51,7 +51,7 @@ Lover of Books and Stories
 Notice the header above: it includes an **eyebrow** ("ScrollStory Demo"), a **divider** (the decorative line of symbols), and a **subtitle** below the title. These hero-only fields are set in the front matter:
 
 ```yaml
-header-eyebrow: ScrollStory Demo
+header-eyebrow: Welcome
 header-divider: ✦ ✦ ✦
 header-subtitle: every component, one essay
 ```
