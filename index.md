@@ -52,7 +52,7 @@ Notice the header above: it includes an **eyebrow** ("ScrollStory Demo"), a **di
 
 ```yaml
 header-eyebrow:
-header-divider: ✦ ✦ ✦
+header-divider:
 header-subtitle: Everyone has a Story
 ```
 
