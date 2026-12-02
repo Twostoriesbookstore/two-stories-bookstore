@@ -10,7 +10,7 @@ header-title: Two Stories Bookstore
 header-eyebrow: ScrollStory Demo
 header-divider: ✦ ✦ ✦
 header-subtitle: every component, one essay
-header-caption: @sebastian_unrau">Sebastian Unrau</a> on <a href="https://unsplash.com">Unsplash</a>
+header-caption: Photo by <a href="https://unsplash.com/@sebastian_unrau">Sebastian Unrau</a> on <a href="https://unsplash.com">Unsplash</a>
 header-position: 0px
 toc-section: piano
 autoscroll: true
