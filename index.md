@@ -8,7 +8,7 @@ summary: The kitchen sink of demos. This essay showcases every ScrollStory compo
 header-image: images/sebastian-unrau-sp-p7uuT0tw-unsplash.jpg
 header-title: Two Stories Bookstore
 header-eyebrow: 
-header-divider: ✦ ✦ ✦
+header-divider: 
 header-subtitle: Welcome
 header-caption: Photo by <a href="https://unsplash.com/@sebastian_unrau">Sebastian Unrau</a> on <a href="https://unsplash.com">Unsplash</a>
 header-position: 0px
