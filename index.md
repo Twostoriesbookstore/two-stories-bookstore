@@ -97,7 +97,7 @@ This project began with a love of books, but it became an opportunity to think m
   caption="Drag the slider to tour the Upstairs and Downstairs of Two Stories Bookstore"
 %}
 
-*delet
+
 
 
 
