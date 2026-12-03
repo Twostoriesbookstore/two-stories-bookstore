@@ -177,7 +177,7 @@ to make a jumbotron unreadable:
   title="A Dark Panel"
   text="Both the band colour and the text colour are stated here, because neither one implies the other."
   background-position="center right"
-  caption="A panel in a colour of your choosing, with the text colour set to suit it."
+  caption=""
 %}
 
 
