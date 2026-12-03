@@ -72,7 +72,7 @@ Whether you are searching for a new perspective, a forgotten classic, or simply 
 
 ## Room to Grow
 {% capture firstimage %}
-The cinematic components do not replace the plain ones — you mix them. Simple images, footnotes, and section headings sit perfectly well beside the full-screen effects we're about to show you.
+This project began with a love of books, but it became an opportunity to think more deeply about the role stories play in our lives. Through researching independent bookstores and developing Two Stories Bookstore, I gained a greater appreciation for the ways books preserve memories, share perspectives, and inspire lifelong learning. More than anything, I learned that every book carries a story, and every reader brings something of their own to the experience.
 
 The craft is in knowing when to use which. Not every moment needs a cinematic treatment. Sometimes a simple image alongside text is exactly right.
 {% endcapture %}
