@@ -70,7 +70,7 @@ Whether you are searching for a new perspective, a forgotten classic, or simply 
 Auto-scroll is off by default on all pages. To enable it, add `autoscroll: true` to a page's metadat. Remove the line (or set it to `false`) to disable it.
 
 
-## All the Basics Still Work
+## Room to Grow
 {% capture firstimage %}
 The cinematic components do not replace the plain ones — you mix them. Simple images, footnotes, and section headings sit perfectly well beside the full-screen effects we're about to show you.
 
