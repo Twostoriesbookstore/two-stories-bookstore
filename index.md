@@ -103,7 +103,7 @@ This project began with a love of books, but it became an opportunity to think m
 
 ## Explore: books...Books...and more BOOKS!
 
-The **sticky background** is similar to a scrollybox but uses CSS `position: sticky` instead of `background-attachment: fixed`. The visual effect is subtly different — the image scrolls *with* you until it reaches the top of the viewport, then sticks while content continues past it.
+Remember the feeling of getting lost in a bookstore with nowhere particular to be? That's the experience I wanted to create here. From the well-loved paperbacks downstairs to the hidden treasures tucked away upstairs, every shelf is filled with stories waiting for their next reader. Some books will bring back memories, some will introduce you to new ideas, and a few might surprise you when you least expect it. The joy isn't just finding the book you came for. It's discovering the one you didn't know you were looking for. Inspired by my research on bookstores and lifelong learning, this space celebrates curiosity, exploration, and the simple pleasure of browsing books.
 
 {% include scrollybox/bg-sticky.html
   image-path="images/misty-forest.jpg"
