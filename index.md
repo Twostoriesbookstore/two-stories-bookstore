@@ -144,12 +144,14 @@ sideways to reveal the photograph. The page continues into the picture.
   overlay="panel"
   box-align="right"
   title="bell hooks"
-  text=""Education is the Practice of Freedom""
+  text="Education is the Practice of Freedom""
   background-position="center"
-  caption=""
+  caption="Panel mode — the words sit on the page, the picture arrives beside them."
 %}
 
-
+The second lets the **image** run the full width, with the text over it on a
+sheer dark scrim. Nothing is hidden; the photograph is the point and the words
+are laid on top.
 
 {% include images/jumbotron.html
   image-path="images/misty-forest.jpg"
