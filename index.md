@@ -114,7 +114,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   box-content="
 Explore & Wonder
 - Hundreds of used books. Countless possibilities.
-- You need more reliable behavior on mobile devices
+- Take your time. The shelves aren't going anywhere.
 - The sticky \"lock-in\" moment adds to your narrative
 "
 %}
