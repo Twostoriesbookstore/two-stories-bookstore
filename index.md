@@ -48,7 +48,7 @@ demo-scenes:
 
 Lover of Books and Stories
 
-Notice the header above: it includes an **eyebrow** ("ScrollStory Demo"), a **divider** (the decorative line of symbols), and a **subtitle** below the title. These hero-only fields are set in the front matter:
+No matter what Your Story is this is a place to discover, rediscover, and connect to the Places & People that are brought together by books...
 
 ```yaml
 header-eyebrow:
