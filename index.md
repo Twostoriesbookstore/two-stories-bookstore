@@ -140,7 +140,7 @@ What resonated with me most during this project was the idea that knowledge does
   title="bell hooks"
   text="Education is the Practice of Freedom"
   background-position="center"
-  caption="Panel mode — the words sit on the page, the picture arrives beside them."
+  caption=""
 %}
 
 The second lets the **image** run the full width, with the text over it on a
