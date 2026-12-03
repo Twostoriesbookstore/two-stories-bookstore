@@ -67,7 +67,7 @@ Inspired by a love of reading, learning, and preserving stories, Two Stories Boo
 
 Whether you are searching for a new perspective, a forgotten classic, or simply a quiet moment with a good book, every visit is an opportunity to begin a new story.
 
-Auto-scroll is off by default on all pages. To enable it, add `autoscroll: true` to a page's metadat. Remove the line (or set it to `false`) to disable it.
+
 
 
 ## Room to Grow
