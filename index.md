@@ -124,7 +124,7 @@ Use `bg-sticky` when:
 %}
 
 
-## Center-Aligned Pull Quote
+## Jorge Luis Borges
 
 {% include typography/pullquote.html
   box-align="center"
