@@ -51,7 +51,7 @@ Lover of Books and Stories
 No matter what Your Story is this is a place to discover, rediscover, and connect to the Places & People that are brought together by books...
 
 ```yaml
-header-eyebrow:
+Every reader becomes part of the story
 header-divider:
 header-subtitle: Everyone has a Story
 ```
