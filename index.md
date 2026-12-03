@@ -2,7 +2,7 @@
 title: 
 author: 
 layout: 
-date: 2025-07-21
+date: 
 thumbnail: images/forest.jpg
 summary: The kitchen sink of demos. This essay showcases every ScrollStory component — background switching, sticky backgrounds, side-scroll sections, juxtapose comparisons, and more.
 header-image: images/sebastian-unrau-sp-p7uuT0tw-unsplash.jpg
