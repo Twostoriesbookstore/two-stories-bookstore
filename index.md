@@ -111,8 +111,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   above-box-space="50vh"
   below-box-space="80vh"
   box-align="right"
-  box-content="
-Explore & Wonder
+  box-content="Explore & Wonder
 - Hundreds of books. Countless possibilities.
 - Take your time, the shelves aren't going anywhere.
 - Curiousity is always in stock.
