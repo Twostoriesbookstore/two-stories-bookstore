@@ -57,7 +57,7 @@ In the quiet, we find ourselves...
 ```
 
 
-## Auto-scroll: demo mode
+
 
 This essay also has `autoscroll: true` in the page header--you may have noticed a little popup in the lower right of your screen--which enables a hands-free scrolling mode useful for demos and recordings. Anywhere on the page, press **P** to start auto-scrolling; press **P** again to pause. Scrolling manually, pressing **Escape**, or using arrow keys also pauses it.
 
