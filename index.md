@@ -112,11 +112,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   below-box-space="80vh"
   box-align="right"
   box-content="
-**Sticky background with right-aligned text box.**
-
-This works like a standard scrollybox but uses a different CSS technique. The image feels more grounded — it moves with the page before locking into place.
-
-Use `bg-sticky` when:
+**:
 - You want the image to arrive with the scroll rather than being revealed behind content
 - You need more reliable behavior on mobile devices
 - The sticky \"lock-in\" moment adds to your narrative
