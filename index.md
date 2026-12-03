@@ -115,7 +115,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
 Explore & Wonder
 - Hundreds of used books. Countless possibilities.
 - Take your time. The shelves aren't going anywhere.
-- The sticky \"lock-in\" moment adds to your narrative
+- Curiosity is always in stock.
 "
 %}
 
