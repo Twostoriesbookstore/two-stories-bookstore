@@ -114,7 +114,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   box-content="
 Explore & Wonder
 - Hundreds of books. Countless possibilities.
-- Take your time. The shelves aren't going anywhere.
+- Take your time, the shelves aren't going anywhere.
 - Curiosity is always in stock.
 "
 %}
