@@ -94,7 +94,7 @@ Below you'll see a **juxtapose component**—an interactive slider that lets rea
   image1="images/misty-forest.jpg"
   image2="images/forest-floor-light.jpg"
   starting-position="35%"
-  caption="Drag the slider to compare two forest scenes — mist vs. dappled light. The starting position is set to 35% so readers see more of the second image initially."
+  caption="Drag the slider to tour the Upstairs and Downstairs of Two Stories Bookstore"
 %}
 
 **Why use juxtapose?** When you want readers to actively explore the relationship between two images. The interactive slider invites engagement—readers control what they see.
