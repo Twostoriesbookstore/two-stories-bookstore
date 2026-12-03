@@ -97,11 +97,7 @@ This project began with a love of books, but it became an opportunity to think m
   caption="Drag the slider to tour the Upstairs and Downstairs of Two Stories Bookstore"
 %}
 
-**Why use juxtapose?** When you want readers to actively explore the relationship between two images. The interactive slider invites engagement—readers control what they see.
-
-**Use cases:** Historical photos showing change over time, different views of the same location, comparing maps or documents, revealing differences that might be subtle.
-
-The `starting-position="35%"` shifts the slider so readers don't start at the default 50/50 split.
+*delet
 
 
 
