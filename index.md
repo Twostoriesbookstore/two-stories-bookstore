@@ -174,15 +174,6 @@ are laid on top.
 %}
 
 
-## Markdown Blockquote
-
-Markdown's own `>` syntax is the recommended pattern in Xanthan for quoting a source. It keeps quotations readable in plain text and easy to style with CSS:
-
-> The forest floor receives only 2% of the sunlight that hits the canopy. What grows there has adapted to work with almost nothing — and yet the understory is where most of the forest's biodiversity lives.
-
-To change the visual texture, edit the `blockquote` rule in `assets/css/typography.css`. The Markdown stays simple; the design lives in CSS.
-
-
 ## 
 
 {% 
