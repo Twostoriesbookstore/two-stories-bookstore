@@ -152,7 +152,7 @@ are laid on top.
   height="60vh"
   overlay="image"
   box-align="right"
-  title="Into the Mist"
+  title="Representation & Power"
   text="An image jumbotron. The photograph is uninterrupted and the scrim only darkens enough to carry the text, which switches to a light colour to suit it."
   background-position="center"
   caption=""
