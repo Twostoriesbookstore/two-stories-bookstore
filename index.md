@@ -190,8 +190,7 @@ Markdown's own `>` syntax is the recommended pattern in Xanthan for quoting a so
 To change the visual texture, edit the `blockquote` rule in `assets/css/typography.css`. The Markdown stays simple; the design lives in CSS.
 
 
-## Standard Scrollybox
-The next section uses a basic scrollybox. Keep scrolling to see text overlay a full-screen background image.
+## 
 
 {% include scrollybox/bg.html
   height="320vh"
