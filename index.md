@@ -199,11 +199,7 @@ To change the visual texture, edit the `blockquote` rule in `assets/css/typograp
   below-box-space="120vh"
   box-align="right"
   box-content="
-**Looking up through the canopy** — this scrollybox is right-aligned, using `box-align: right`.
-
-All the same Markdown works inside a scrollybox. Use them freely alongside the more elaborate components.
-
-Use `above-box-space` and `below-box-space` to control pacing — more space means slower, more contemplative scrolling.
+**
 "
 %}
 
