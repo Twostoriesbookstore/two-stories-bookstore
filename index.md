@@ -52,7 +52,7 @@ No matter what Your Story is this is a place to discover, rediscover, and connec
 
 ```yaml
 Every reader becomes part of the story
-header-divider:
+A community grows one story at a time
 header-subtitle: Everyone has a Story
 ```
 
