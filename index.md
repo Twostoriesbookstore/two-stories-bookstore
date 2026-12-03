@@ -146,7 +146,7 @@ sideways to reveal the photograph. The page continues into the picture.
   title="bell hooks"
   text=""Education is the Practice of Freedom""
   background-position="center"
-  caption="Panel mode — the words sit on the page, the picture arrives beside them."
+  caption=""
 %}
 
 The second lets the **image** run the full width, with the text over it on a
