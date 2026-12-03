@@ -129,7 +129,7 @@ Use `bg-sticky` when:
 {% include typography/pullquote.html
   box-align="center"
   width="70%"
-  text="A center-aligned pull quote at 70% width creates a visual pause that spans nearly the full text column. Use this for the single most important statement in your essay."
+  text="I have always imagined that Paradise will be a kind of library"
 %}
 
 The pull quote above uses `box-align=\"center\"` and `width=\"70%\"` — wider and more prominent than a left- or right-aligned one. Reserve center-aligned quotes for your most important ideas.
