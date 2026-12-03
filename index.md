@@ -130,7 +130,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
 What resonated with me most during this project was the idea that knowledge does not belong to any single place. It moves between archives, libraries, museums, classrooms, bookstores, and the people who visit them. Each plays a role in ensuring that ideas remain available for future generations to encounter, question, and reinterpret
 
 
-## place holder
+##
 
 {% include images/jumbotron.html
   image-path="images/autumn-forest.jpg"
