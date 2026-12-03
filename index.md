@@ -113,7 +113,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   box-align="right"
   box-content="
 Explore & Wonder
-- Hundreds of used books. Countless possibilities.
+- Hundreds of books. Countless possibilities.
 - Take your time. The shelves aren't going anywhere.
 - Curiosity is always in stock.
 "
