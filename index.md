@@ -91,7 +91,7 @@ This project began with a love of books, but it became an opportunity to think m
 
 
 {% include images/juxtapose.html
-  image1="images/bookstore-entry.jpg"
+  image1="images/entry-you.jpg"
   image2="images/charming-second-story.jpg"
   starting-position="35%"
   caption="Drag the slider to tour the Upstairs and Downstairs of Two Stories Bookstore"
