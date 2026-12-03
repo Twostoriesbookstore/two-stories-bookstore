@@ -143,7 +143,7 @@ sideways to reveal the photograph. The page continues into the picture.
   height="60vh"
   overlay="panel"
   box-align="right"
-  title="Autumn Canopy"
+  title="bell hooks"
   text="A panel jumbotron. The band on the right is the page's own colour, fading leftward to let the photograph through. `box-align` sets both which side the text takes and which way the gradient runs."
   background-position="center"
   caption="Panel mode — the words sit on the page, the picture arrives beside them."
