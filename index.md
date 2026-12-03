@@ -113,7 +113,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
   box-align="right"
   box-content="
 Explore & Wonder
-- You want the image to arrive with the scroll rather than being revealed behind content
+- Hundreds of used books. Countless possibilities.
 - You need more reliable behavior on mobile devices
 - The sticky \"lock-in\" moment adds to your narrative
 "
