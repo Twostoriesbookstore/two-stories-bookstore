@@ -88,7 +88,7 @@ This project began with a love of books, but it became an opportunity to think m
 
 
 ## Upstairs/Downstairs
-Below you'll see a **juxtapose component**—an interactive slider that lets readers compare two images by dragging a handle left and right.
+
 
 {% include images/juxtapose.html
   image1="images/misty-forest.jpg"
