@@ -115,7 +115,7 @@ Remember the feeling of getting lost in a bookstore with nowhere particular to b
 Explore & Wonder
 - Hundreds of books. Countless possibilities.
 - Take your time, the shelves aren't going anywhere.
-- Curiosity is always in stock.
+- Curiousity is always in stock.
 "
 %}
 
