@@ -153,7 +153,7 @@ are laid on top.
   overlay="image"
   box-align="right"
   title="Representation & Power"
-  text="An image jumbotron. The photograph is uninterrupted and the scrim only darkens enough to carry the text, which switches to a light colour to suit it."
+  text="Throughout the semester, I found myself asking whose voices are represented, what values are being promoted, and what assumptions are embedded within cultural institutions and media messages. These questions became an important part of both my analysis and my personal growth as a student."
   background-position="center"
   caption=""
 %}
