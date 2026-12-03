@@ -1,5 +1,5 @@
 ---
-title: Forest
+title: 
 author: 
 layout: 
 date: 2025-07-21
