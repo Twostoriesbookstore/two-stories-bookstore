@@ -80,7 +80,7 @@ This project began with a love of books, but it became an opportunity to think m
   image-position="right"
   image-width="48%"
   caption="Learning & Growing"
-  image-path="images/960px-Fern_Carpet_(9002108266).jpg"
+  image-path="images/bookstore-stairs.jpeg"
   text=firstimage
 %}
 
