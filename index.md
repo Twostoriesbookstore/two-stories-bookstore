@@ -105,7 +105,7 @@ The `starting-position="35%"` shifts the slider so readers don't start at the de
 
 
 
-## Sticky Background
+## Explore: books...Books...and more BOOKS!
 
 The **sticky background** is similar to a scrollybox but uses CSS `position: sticky` instead of `background-attachment: fixed`. The visual effect is subtly different — the image scrolls *with* you until it reaches the top of the viewport, then sticks while content continues past it.
 
