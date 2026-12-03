@@ -10,7 +10,7 @@ header-title: Two Stories Bookstore
 header-eyebrow: 
 header-divider: 
 header-subtitle: Welcome
-header-caption: Photo by <a href="https://unsplash.com/@sebastian_unrau">Sebastian Unrau</a> on <a href="https://unsplash.com">Unsplash</a>
+header-caption: 
 header-position: 0px
 toc-section: piano
 autoscroll: true
