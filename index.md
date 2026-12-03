@@ -1,6 +1,6 @@
 ---
 title: Forest
-author: Fred Gibbs
+author: 
 layout: 
 date: 2025-07-21
 thumbnail: images/forest.jpg
