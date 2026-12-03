@@ -164,9 +164,7 @@ are laid on top.
   caption=""
 %}
 
-Whenever you change `bg-color`, set `text-color` to match. The two are
-independent, so a dark band with the default dark text is the one reliable way
-to make a jumbotron unreadable:
+
 
 {% include images/jumbotron.html
   image-path="images/forest-floor-light.jpg"
