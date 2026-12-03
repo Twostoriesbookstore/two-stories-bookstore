@@ -52,8 +52,8 @@ No matter what Your Story is this is a place to discover, rediscover, and connec
 
 ```yaml
 Every reader becomes part of the story
-A community grows one story at a time
-We are more than books, more than stories, we are Community...
+Time slows down between the pages
+In the quiet, we find ourselves...
 ```
 
 
