@@ -59,7 +59,13 @@ In the quiet, we find ourselves...
 
 
 
-This essay also has `autoscroll: true` in the page header--you may have noticed a little popup in the lower right of your screen--which enables a hands-free scrolling mode useful for demos and recordings. Anywhere on the page, press **P** to start auto-scrolling; press **P** again to pause. Scrolling manually, pressing **Escape**, or using arrow keys also pauses it.
+Every book has a story to tell, and every reader brings a story of their own.
+
+Two Stories Bookstore was created from a belief that books are more than objects on a shelf. They preserve ideas, memories, and experiences that connect us across generations. A good book can transport us to another place, challenge our assumptions, offer comfort in difficult moments, or help us see ourselves in a new way.
+
+Inspired by a love of reading, learning, and preserving stories, Two Stories Bookstore is imagined as a place for discovery and reflection. It is a space where readers can slow down, wander through the shelves, and find books that leave a lasting impression long after the final page.
+
+Whether you are searching for a new perspective, a forgotten classic, or simply a quiet moment with a good book, every visit is an opportunity to begin a new story.
 
 Auto-scroll is off by default on all pages. To enable it, add `autoscroll: true` to a page's metadat. Remove the line (or set it to `false`) to disable it.
 
