@@ -131,12 +131,7 @@ Explore & Wonder
 What resonated with me most during this project was the idea that knowledge does not belong to any single place. It moves between archives, libraries, museums, classrooms, bookstores, and the people who visit them. Each plays a role in ensuring that ideas remain available for future generations to encounter, question, and reinterpret
 
 
-## Jumbotron, Two Ways
-
-A jumbotron comes in two flavours, and `overlay` picks between them.
-
-The first is a **panel**: the words sit on a band of solid colour that fades
-sideways to reveal the photograph. The page continues into the picture.
+## 
 
 {% include images/jumbotron.html
   image-path="images/autumn-forest.jpg"
