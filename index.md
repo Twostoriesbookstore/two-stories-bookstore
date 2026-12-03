@@ -192,13 +192,7 @@ To change the visual texture, edit the `blockquote` rule in `assets/css/typograp
 
 ## 
 
-{% include scrollybox/bg.html
-  height="320vh"
-  image-path="images/tree-canopy-up.jpg"
-  above-box-space="100vh"
-  below-box-space="120vh"
-  box-align="right"
-  box-content="
+{% 
 **
 "
 %}
