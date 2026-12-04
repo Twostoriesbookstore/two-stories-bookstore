@@ -1,6 +1,6 @@
 ---
-title: Forest
-author: Fred Gibbs
+title: Two Stories Bookstore
+author: Mariama Rivera
 layout: scrollstory
 date: 2025-07-21
 thumbnail: images/ladder-books.jpeg
@@ -15,10 +15,7 @@ header-position: 0px
 toc-section: piano
 autoscroll: true
 
-geo: [44.600000, -110.500000]
-placename: Yellowstone National Park
-tags:
-  - music
+
 demo-scenes:
   - image-path: /scrollstories/forest/images/960px-Fern_Carpet_(9002108266).jpg
     alt-text: A thick carpet of ferns beneath tall forest trees
