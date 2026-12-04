@@ -5,7 +5,13 @@ layout: base
 
 # Bibliography
 
+hooks, b. (1994). Teaching to transgress: Education as the practice of freedom. Routledge.
 
+hooks, b. (2000). All about love: New visions. William Morrow.
+
+Hobbs, R. (2010). Digital and media literacy: A plan of action. Aspen Institute.
+
+Hobbs, R. (2021). Mind over media: Propaganda education for a digital age. W. W. Norton & Company.
 
 Borges, J. L. (n.d.). I have always imagined that Paradise will be a kind of library. (Quotation frequently referenced in bookstore project materials).
 
