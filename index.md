@@ -285,7 +285,7 @@ Mist softens the boundaries between trees." | split: '|'
 
 
 ## What I've Learned
-- **Basic images and typography** — Images (figure + figure-wrap), headings, footnotes, pull quotes, block quotes, alert boxes
+- **Bookstores are about much more than books. They create opportunities for learning, connection, and community.
 - **Fancier scrolling images full-width images** — Scrollyboxes (bg.html), carousels, jumbotrons, pacing control
 - **Additional features:**
   - Juxtapose interactive comparisons with custom starting position
