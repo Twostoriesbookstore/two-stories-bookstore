@@ -133,7 +133,7 @@ What resonated with me most during this project was the idea that knowledge does
 
 
 {% include images/jumbotron.html
-  image-path="images/mlk-hand.jpg"
+  image-path="images/mlk-hand.jpeg"
   height="60vh"
   overlay="panel"
   box-align="right"
