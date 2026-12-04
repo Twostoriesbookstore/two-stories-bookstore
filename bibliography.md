@@ -5,7 +5,7 @@ layout: base
 
 # Bibliography
 
-Books
+
 
 Borges, J. L. (n.d.). I have always imagined that Paradise will be a kind of library. (Quotation frequently referenced in bookstore project materials).
 
