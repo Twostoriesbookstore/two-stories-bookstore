@@ -80,7 +80,7 @@ This project began with a love of books, but it became an opportunity to think m
   image-position="right"
   image-width="48%"
   caption="Learning & Growing"
-  image-path="images/growing-grow.jpeg"
+  image-path="images/growing-grow.jpg"
   text=firstimage
 %}
 
