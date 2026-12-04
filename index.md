@@ -166,12 +166,7 @@ What resonated with me most during this project was the idea that knowledge does
 
 
 
-##
 
-
-## Side-Scroll Section
-
-The **side-scroll** component creates a different reading pattern: images appear inline with your text, breaking the vertical flow with full-width visuals.
 
 {% include scrollybox/bg-ss.html
   ss-id="forest-walk"
