@@ -1,5 +1,5 @@
 ---
-title: Two Stories Bookstore
+title:
 author: Mariama Rivera
 layout: scrollstory
 date: 2025-07-21
