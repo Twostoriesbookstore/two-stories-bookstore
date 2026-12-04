@@ -184,7 +184,7 @@ What resonated with me most during this project was the idea that knowledge does
 {% include scrollybox/bg-ss-close.html %}
 
 
-## Image Carousel With Full Options
+Image Carousel With Full Options
 Here's a carousel with titles and captions:
 
 {% assign forest_images =
