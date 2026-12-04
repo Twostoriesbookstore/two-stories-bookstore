@@ -4,7 +4,7 @@ author: Mariama Rivera
 layout: scrollstory
 date: 2025-07-21
 thumbnail: images/ladder-books.jpeg
-summary: The kitchen sink of demos. This essay showcases every ScrollStory component — background switching, sticky backgrounds, side-scroll sections, juxtapose comparisons, and more.
+summary: Where you are free to roam...
 header-image: images/ladder-books.jpeg
 header-title: Two Stories Bookstore
 header-eyebrow: 
