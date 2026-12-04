@@ -284,7 +284,7 @@ Mist softens the boundaries between trees." | split: '|'
 %}
 
 
-## What You've Learned
+## What I've Learned
 - **Basic images and typography** — Images (figure + figure-wrap), headings, footnotes, pull quotes, block quotes, alert boxes
 - **Fancier scrolling images full-width images** — Scrollyboxes (bg.html), carousels, jumbotrons, pacing control
 - **Additional features:**
