@@ -17,7 +17,7 @@ autoscroll: true
 
 
 demo-scenes:
-  - image-path: /scrollstories/forest/images/960px-Fern_Carpet_(9002108266).jpg
+  - image-path: /winding-staircase.jpeg
     alt-text: A thick carpet of ferns beneath tall forest trees
     heading: Give the image time
     text: >-
