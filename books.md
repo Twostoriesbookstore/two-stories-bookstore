@@ -3,7 +3,7 @@ title: Template Instructions
 layout: base
 ---
 
-# Featured Staff Picks
+#                       Featured Staff Picks
 
 The Diary of a Bookseller - Shaun Bythell
 
@@ -45,7 +45,7 @@ Ceremony - Leslie Marmon Silko
 
 The Round House - Louise Erdrich
 
-Rare & Collectible Corner
+                        Rare & Collectible Corner
 
 Moby-Dick - Herman Melville
 
@@ -63,7 +63,7 @@ The Picture of Dorian Gray - Oscar Wilde
 
 Frankenstein - Mary Shelley
 
-True Crime & Mystery Shelf
+                        True Crime & Mystery Shelf
 
 In Cold Blood - Truman Capote
 
@@ -77,9 +77,8 @@ And Then There Were None - Agatha Christie
 
 The Maltese Falcon - Dashiell Hammett
 
-A Website-Friendly Display
 
 
-Search & You Shall Find:
+                        Search & You Shall Find:
 
 Our shelves are filled with stories waiting for their next reader. From rare and collectible classics to regional history, true crime, archives, Indigenous studies, and the everyday adventures of booksellers, these are some of the titles that inspire the character of Two Stories Bookstore. Every book here has a story. Sometimes more than one.
