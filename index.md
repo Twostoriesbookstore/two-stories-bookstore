@@ -176,7 +176,7 @@ What resonated with me most during this project was the idea that knowledge does
 {% include scrollybox/bg-ss-image.html
   ss-id="forest-walk"
   image-path="images/airstream.jpg"
-  alt-text="A carpet of ferns covering the forest floor"
+  alt-text=
 %}
 
 
