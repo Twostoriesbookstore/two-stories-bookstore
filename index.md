@@ -289,7 +289,7 @@ Mist softens the boundaries between trees." | split: '|'
 - **My interests in books, archives, preservation, and literacy are all connected in ways I had not fully realized before.
 - **My goal is not simply to own a bookstore, but to create a space where people feel free to explore, learn, and belong.
 
-**You've seen most of the Xanthan toolkit.** Not every essay needs every feature, but you now have complete control over how to tell visual stories on the web.
+
 
 ---
 
