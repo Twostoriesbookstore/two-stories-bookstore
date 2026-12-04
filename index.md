@@ -166,59 +166,7 @@ What resonated with me most during this project was the idea that knowledge does
 
 
 
-## Background Switching: Multiple Images
-This is the component that makes a scrollstory truly cinematic. You're about to scroll through a section where the background image **switches multiple times** as you read, creating a visual sequence that matches your narrative.
-
-**Watch carefully:** The background starts with one image, then switches to a second, then a third. The text box stays visible throughout.
-
-{% include scrollybox/bg-multi-long.html
-  bg-id="forest-bg"
-  image-path="images/forest-floor-light.jpg"
-  above-box-space="0"
-%}
-
-The first image — a foggy forest scene. This multi-section scrollybox opens with `bg-multi-long.html`, which sets the initial background. Content between here and the `bg-multi-long-close.html` tag appears in a text box that scrolls over the changing backgrounds.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec ante ligula. Nulla fringilla ligula sit amet nisl consectetur ultricies. Mauris ac tellus eu ante lobortis rhoncus non eu nisl.
-
-
-### SWITCH: Moss and Bark
-
-{% include scrollybox/bg-switch.html
-  image-path="images/1280px-Mossy_tree_bark_(Unsplash).jpg"
-  switch-id="forest-switch1"
-  bg-id="forest-bg"
-%}
-
-The background just switched to moss on a log. Each `bg-switch` tag triggers a new background image when the reader scrolls past it. You can chain as many switches as your narrative needs.
-
-Duis ut dui dolor. Integer eu lectus at tellus accumsan euismod eget a ligula. Morbi venenatis, elit eu varius fermentum, ligula est dictum massa, sit amet ullamcorper augue nisl ut nunc.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec ante ligula. Nulla fringilla ligula sit amet nisl consectetur ultricies. Mauris ac tellus eu ante lobortis rhoncus non eu nisl.
-
-
-
-### SWITCH: Looking Up
-
-{% include scrollybox/bg-switch.html
-  image-path="images/tree-canopy-up.jpg"
-  switch-id="forest-switch2"
-  bg-id="forest-bg"
-%}
-
-Now the canopy — three layers of the forest shown through three background switches. This technique works for:
-- Spatial narratives (moving through a building, landscape, or archive)
-- Temporal sequences (before, during, after)
-- Evidence building (presenting multiple sources for one argument)
-- Scale shifts (close-up → medium → wide)
-
-Duis eros odio, fringilla et pulvinar vitae, eleifend quis elit. Sed eleifend lectus in bibendum elementum. Watch as the text box scrolls out of view, followed by the background fading away.
-
-{% include scrollybox/bg-multi-long-close.html %}
-
-
-## Back to Normal Flow
-Notice how smoothly you transitioned from that immersive multi-image sequence back to regular essay format? Mixing intense and calm sections is what creates rhythm — and rhythm is what keeps a long scrolling essay readable.
+##
 
 
 ## Side-Scroll Section
