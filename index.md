@@ -143,9 +143,7 @@ What resonated with me most during this project was the idea that knowledge does
   caption=""
 %}
 
-The second lets the **image** run the full width, with the text over it on a
-sheer dark scrim. Nothing is hidden; the photograph is the point and the words
-are laid on top.
+
 
 {% include images/jumbotron.html
   image-path="images/misty-forest.jpg"
