@@ -287,7 +287,7 @@ Mist softens the boundaries between trees." | split: '|'
 ## What I've Learned
 - Bookstores are about much more than books. They create opportunities for learning, connection, and community.
 - My interests in books, archives, preservation, and literacy are all connected in ways I had not fully realized before.
-- **My goal is not simply to own a bookstore, but to create a space where people feel free to explore, learn, and belong.
+- My goal is not simply to own a bookstore, but to create a space where people feel free to explore, learn, and belong.
 
 
 
