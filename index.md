@@ -184,18 +184,18 @@ What resonated with me most during this project was the idea that knowledge does
 {% include scrollybox/bg-ss-close.html %}
 
 
-Image Carousel With Full Options
-Here's a carousel with titles and captions:
+Reading Between the Lines
+
 
 {% assign forest_images =
-"images/autumn-forest.jpg,
-images/forest-floor-light.jpg,
-images/misty-forest.jpg,
-images/mountain-stream.jpg" | split: ','
+"images/antique-map.jpg,
+images/book-press-light.jpg,
+images/library-card.jpg,
+images/manuscript.jpg" | split: ','
 %}
 
 {% assign forest_headers =
-"Ferns,Nurse Log,Autumn Canopy,Morning Mist" | split: ','
+"Antique Map,Antique Book Press,Vintage Library Card Record,Ancient Manuscript" | split: ','
 %}
 
 {% assign forest_captions =
