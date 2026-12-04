@@ -106,7 +106,7 @@ This project began with a love of books, but it became an opportunity to think m
 Remember the feeling of getting lost in a bookstore with nowhere particular to be? That's the experience I wanted to create here. From the well-loved paperbacks downstairs to the hidden treasures tucked away upstairs, every shelf is filled with stories waiting for their next reader. Some books will bring back memories, some will introduce you to new ideas, and a few might surprise you when you least expect it. The joy isn't just finding the book you came for. It's discovering the one you didn't know you were looking for. Inspired by my research on bookstores and lifelong learning, this space celebrates curiosity, exploration, and the simple pleasure of browsing books.
 
 {% include scrollybox/bg-sticky.html
-  image-path="images/misty-forest.jpg"
+  image-path="images/light-pages.jpg"
   height="100vh"
   above-box-space="50vh"
   below-box-space="80vh"
