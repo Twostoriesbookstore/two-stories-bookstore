@@ -158,17 +158,7 @@ What resonated with me most during this project was the idea that knowledge does
 
 
 
-{% include images/jumbotron.html
-  image-path="images/forest-floor-light.jpg"
-  height="50vh"
-  box-align="left"
-  bg-color="var(--bg-feature-band)"
-  text-color="var(--text-on-dark)"
-  title="A Dark Panel"
-  text="Both the band colour and the text colour are stated here, because neither one implies the other."
-  background-position="center right"
-  caption=""
-%}
+
 
 
 
