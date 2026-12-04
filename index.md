@@ -196,10 +196,10 @@ images/manuscript.jpeg" | split: ','
 %}
 
 {% assign forest_captions =
-"Ancient plant forms thriving in filtered light.|
-Decomposition feeds the next generation.|
-The canopy transforms with the seasons.|
-Mist softens the boundaries between trees." | split: '|'
+"Imagine distant places long before they could visited.|
+Transforming ideas into books that could be shared across generations.|
+Every card tells quiet stories about the books people borrowed and loved.|
+Stories, knowledge, and human experiences endure across centuries." | split: '|'
 %}
 
 {% include images/carousel.html
