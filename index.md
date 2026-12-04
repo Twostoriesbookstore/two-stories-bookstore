@@ -172,8 +172,8 @@ What resonated with me most during this project was the idea that knowledge does
 
 {% include scrollybox/bg-ss-image.html
   ss-id="forest-walk"
-  image-path="images/airstream.jpeg"
-  alt-text=
+  image-path="images/airstream-book.jpeg"
+  alt-text="Two Stories Bookstore mobile bookstore"
 %}
 
 
@@ -185,10 +185,10 @@ Reading Between the Lines
 
 
 {% assign forest_images =
-"images/antique-map.jpg,
-images/book-press-light.jpg,
-images/library-card.jpg,
-images/manuscript.jpg" | split: ','
+"images/antique-map.jpeg,
+images/book-press.jpeg,
+images/library-card.jpeg,
+images/manuscript.jpeg" | split: ','
 %}
 
 {% assign forest_headers =
@@ -221,8 +221,3 @@ Mist softens the boundaries between trees." | split: '|'
 
 ---
 
-**Feeling overwhelmed?** You do not have to use all of this. Delete whole sections until what is left is the essay you actually want, then add components back one at a time. There is nothing special about this page — it is an ordinary Markdown file that happens to call a lot of components.
-
-
-## Ready to Create Your Own?
-Start with the [Getting Started guide]({{ site.baseurl }}/docs/getting-started/) to create your own site first. Once you have a working site, come back here to build your ScrollStory.
