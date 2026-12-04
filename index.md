@@ -196,7 +196,7 @@ images/manuscript.jpeg" | split: ','
 %}
 
 {% assign forest_captions =
-"Imagine distant places long before they could visited.|
+"Imagine distant places long before they could be visited.|
 Transforming ideas into books that could be shared across generations.|
 Every card tells quiet stories about the books people borrowed and loved.|
 Stories, knowledge, and human experiences endure across centuries." | split: '|'
