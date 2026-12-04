@@ -15,7 +15,7 @@ Bythell, S. (2019). Confessions of a bookseller. Melville House.
 
 Bythell, S. (2022). Remainders of the day: One shop, one damn hard year. Godine.
 
-Course and Academic Resources
+Course and Academic Resources:
 
 Amaranth Digital Humanities Studio. (n.d.). Amaranth Digital Humanities Studio. University of New Mexico. https://amaranth.unm.edu
 
@@ -23,13 +23,13 @@ University of New Mexico. (2026). LAIS 309 course materials and assigned reading
 
 University of New Mexico. (2026). LAIS 311 internship course materials. University of New Mexico.
 
-Archival and Professional Sources
+Archival and Professional Sources:
 
 Center for Southwest Research. (n.d.). Archival collections and preservation resources. University of New Mexico Libraries.
 
 Gorman, Z. (n.d.). Research and historical interpretation related to the Carl Gorman Collection and Navajo Code Talkers. Center for Southwest Research.
 
-Websites and Digital Projects
+Websites and Digital Projects:
 
 Rivera, M. (2026). Two Stories Bookstore [Project website]. http://two-stories-bookstore.github.io/
 
