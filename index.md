@@ -3,7 +3,7 @@ title: Forest
 author: Fred Gibbs
 layout: scrollstory
 date: 2025-07-21
-thumbnail: images/forest.jpg
+thumbnail: images/ladder-books.jpg
 summary: The kitchen sink of demos. This essay showcases every ScrollStory component — background switching, sticky backgrounds, side-scroll sections, juxtapose comparisons, and more.
 header-image: images/sebastian-unrau-sp-p7uuT0tw-unsplash.jpg
 header-title: Two Stories Bookstore
