@@ -188,7 +188,7 @@ Reading Between the Lines
 "images/antique-map.jpeg,
 images/book-press.jpeg,
 images/library-card.jpeg,
-images/manuscript.jpeg" | split: ','
+images/ancient-manuscript.jpeg" | split: ','
 %}
 
 {% assign forest_headers =
