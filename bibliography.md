@@ -15,7 +15,7 @@ Bythell, S. (2019). Confessions of a bookseller. Melville House.
 
 Bythell, S. (2022). Remainders of the day: One shop, one damn hard year. Godine.
 
-Course and Academic Resources:
+                        Course and Academic Resources:
 
 Amaranth Digital Humanities Studio. (n.d.). Amaranth Digital Humanities Studio. University of New Mexico. https://amaranth.unm.edu
 
@@ -29,11 +29,11 @@ Center for Southwest Research. (n.d.). Archival collections and preservation res
 
 Gorman, Z. (n.d.). Research and historical interpretation related to the Carl Gorman Collection and Navajo Code Talkers. Center for Southwest Research.
 
-Websites and Digital Projects:
+                        Websites and Digital Projects:
 
 Rivera, M. (2026). Two Stories Bookstore [Project website]. http://two-stories-bookstore.github.io/
 
-Interviews, Conversations, and Personal Communications
+                Interviews, Conversations, and Personal Communications
 
 Geherin, C. (2026). Personal communication regarding archival processing, preservation practices, and internship supervision.
 
