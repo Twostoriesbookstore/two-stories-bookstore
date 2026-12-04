@@ -286,7 +286,7 @@ Mist softens the boundaries between trees." | split: '|'
 
 ## What I've Learned
 - **Bookstores are about much more than books. They create opportunities for learning, connection, and community.
-- **Fancier scrolling images full-width images** — Scrollyboxes (bg.html), carousels, jumbotrons, pacing control
+- **My interests in books, archives, preservation, and literacy are all connected in ways I had not fully realized before.
 - **Additional features:**
   - Juxtapose interactive comparisons with custom starting position
   - Sticky backgrounds (bg-sticky)
