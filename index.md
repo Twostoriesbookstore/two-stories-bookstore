@@ -287,14 +287,7 @@ Mist softens the boundaries between trees." | split: '|'
 ## What I've Learned
 - **Bookstores are about much more than books. They create opportunities for learning, connection, and community.
 - **My interests in books, archives, preservation, and literacy are all connected in ways I had not fully realized before.
-- **Additional features:**
-  - Juxtapose interactive comparisons with custom starting position
-  - Sticky backgrounds (bg-sticky)
-  - Background switching with multiple images (bg-multi-long + bg-switch)
-  - Side-scroll sections (bg-ss + bg-ss-image + bg-ss-close)
-  - Center-aligned pull quotes and Markdown blockquotes styled with CSS
-  - Header eyebrow, divider, and subtitle fields
-  - Auto-scroll for demos
+- **My goal is not simply to own a bookstore, but to create a space where people feel free to explore, learn, and belong.
 
 **You've seen most of the Xanthan toolkit.** Not every essay needs every feature, but you now have complete control over how to tell visual stories on the web.
 
