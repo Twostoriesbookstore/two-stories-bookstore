@@ -87,7 +87,7 @@ This project began with a love of books, but it became an opportunity to think m
 ## Upstairs/Downstairs
 
 
-{% include images/.html
+{% include images/juxtapose.html
   image1="images/entry-you.jpg"
   image2="images/charming-second-story.jpg"
   starting-position="35%"
