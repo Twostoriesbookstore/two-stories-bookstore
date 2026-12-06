@@ -176,7 +176,9 @@ What resonated with me most during this project was the idea that knowledge does
   alt-text="Two Stories Bookstore mobile bookstore"
 %}
         The bookstore is on the move! 
-        Follow our scheduled stops around the city.
+      Follow our scheduled stops around the city
+
+
 
 
 
