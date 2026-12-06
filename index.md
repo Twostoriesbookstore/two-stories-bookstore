@@ -175,8 +175,10 @@ What resonated with me most during this project was the idea that knowledge does
   image-path="images/airstream-book.jpeg"
   alt-text="Two Stories Bookstore mobile bookstore"
 %}
-The bookstore is on the move! 
-Follow our scheduled stops around the city.
+        The bookstore is on the move! 
+        Follow our scheduled stops around the city.
+
+
 
 
 
