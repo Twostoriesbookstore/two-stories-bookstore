@@ -181,6 +181,7 @@ What resonated with me most during this project was the idea that knowledge does
 {% include scrollybox/bg-ss-close.html %}
 
 
+The bookstore is on the move! Follow our scheduled stops around the city and enjoy the same carefully curated collection wherever we go.
 Reading Between the Lines
 
 
